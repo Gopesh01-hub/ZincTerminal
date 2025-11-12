@@ -1,0 +1,49 @@
+# Build artifacts
+/build/
+/bin/
+*.o
+*.obj
+*.d
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+
+# Generated files
+*.log
+*.tmp
+*.swp
+*.swo
+*.cache
+*.tar
+*.tar.gz
+
+# Tooling outputs
+/compile_commands.json
+/CMakeFiles/
+/CMakeCache.txt
+/.cmake/api/
+
+# IDE / editor state
+.vscode/
+.idea/
+.vs/
+*.code-workspace
+
+# OS noise
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Secrets / env
+.env
+.env.*
+
+# Archives and downloaded samples
+*.zip
+*.gz
+*.tgz
+*.bz2
